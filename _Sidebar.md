@@ -1,7 +1,7 @@
 - User
-- [회원가입](https://github.com/kkoon9/SOPT_SERVER/wiki/Signup)
-- [로그인](https://github.com/kkoon9/SOPT_SERVER/wiki/Signin)
-- [ID 중복체크](https://github.com/kkoon9/SOPT_SERVER/wiki/Check)
+    - [회원가입](https://github.com/kkoon9/SOPT_SERVER/wiki/Signup)
+    - [로그인](https://github.com/kkoon9/SOPT_SERVER/wiki/Signin)
+    - [ID 중복체크](https://github.com/kkoon9/SOPT_SERVER/wiki/Check)
 - Blog
     - [블로그 생성하기](https://github.com/kkoon9/SOPT_SERVER/wiki/createBlog)
     - [호스트로 블로그 읽어오기](https://github.com/kkoon9/SOPT_SERVER/wiki/readBlogHost)
