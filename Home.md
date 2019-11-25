@@ -30,3 +30,8 @@
 ### [댓글 index로 댓글 읽어오기](https://github.com/kkoon9/SOPT_SERVER/wiki/readCommentIdx)
 ### [댓글 수정하기](https://github.com/kkoon9/SOPT_SERVER/wiki/updateComment)
 ### [댓글 삭제하기](https://github.com/kkoon9/SOPT_SERVER/wiki/deleteComment)
+
+# 오류 보고서
+1. Failed to save 'package.json': The content of the file is newer. Please compare your version with the file contents.
+
+2. TypeError: Router.use() requires a middleware function but got a Object
