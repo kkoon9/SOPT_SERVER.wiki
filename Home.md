@@ -1,13 +1,24 @@
 ### SOPT 세미나 과제
+
 # BASE URL
 ## http://13.125.42.117:3000
+
 # 업데이트 내역
+## 2019.11.26
+### ~/:blogIdx/article : blogIdx(parameters)를 가져오는 방법 추가했습니다.  
+- router를 선언할 때 다음과 같이 mergeParams 옵션을 true로 선언해주어야 합니다.
+```js
+const router = express.Router({mergeParams: true});
+
+```
 ## 2019.11.24
 - 회원가입에서 ID 중복체크를 분리시켰습니다.
+
 # User
 ### [회원가입](https://github.com/kkoon9/SOPT_SERVER/wiki/Signup)
 ### [로그인](https://github.com/kkoon9/SOPT_SERVER/wiki/Signin)
 ### [ID 중복체크](https://github.com/kkoon9/SOPT_SERVER/wiki/Check)
+
 # Blog
 ### [블로그 생성하기](https://github.com/kkoon9/SOPT_SERVER/wiki/createBlog)
 ### [호스트로 블로그 읽어오기](https://github.com/kkoon9/SOPT_SERVER/wiki/readBlogHost)
